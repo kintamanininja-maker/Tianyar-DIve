@@ -1,0 +1,11 @@
+# Netlify reads this file (it is ignored everywhere else).
+# The data files are checked again on every visit, so edits show up straight away.
+/data/*
+  Cache-Control: no-cache
+/audio/*
+  Cache-Control: public, max-age=86400
+/images/*
+  Cache-Control: public, max-age=86400
+# Built files have a unique name per version, so they can be kept for a long time.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
